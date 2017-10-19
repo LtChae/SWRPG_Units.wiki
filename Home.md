@@ -1,6 +1,9 @@
 # SWRPG Unit System
 
 ## Overview
+This system is designed to augment the existing Mass Combat rules in the system. Instead of abstract measurements, the strength of a side engaged in Mass Combat is defined by easily understood and tracked values, removing the arbitrary nature of Mass Combat in favor of a more player-accessible system.
+
+That said, only use these rules if Mass Combat is a common and central focus of your campaign. For occasional set-pieces, especially if the players are only peripherally involved, use the existing rules as defined.
 
 ## Characteristics
 Units have three characteristics that they calculate their stats from.
@@ -39,4 +42,31 @@ This is a number that the unit starts with that represents it's will to fight. T
 This represents the number of Losses a unit can take before being destroyed. If the threshold is exceeded, the unit is removed from the battle and any remaining members are either captured or flee the field.
 
 ## Talents
+Units can have a number of Talents to further customize them. See the examples below but feel free to make up new ones as needed.
 
+* **Terror**
+    * Whenever this unit inflicts Morale damage, add 1 per rank of Terror.
+* **Assault**
+    * On a successful Attack action, inflict one additional Loss per rank of Assault.
+* **Elite**
+    * Whenever this unit would suffer Morale damage, suffer one less per rank of Elite.
+* **Guerrilla**
+    * Add ■per rank of Guerrilla to Attacks made in Urban or Rugged terrain.
+* **Dig In**
+    * As a maneuver, this unit can increase its defense by up to one. Lose this bonus if the unit moves.
+* **Dig In (Improved)**
+    * The effects of Dig-In apply to all allied units within Close range.
+* **AT Launcher**
+    * As a Maneuver, ignore a point of armor per rank of AT Launcher until this unit's next turn.
+* **Fortify**
+    * As an Action, add up to 1 Armor to all Allied Infantry units within Close range.
+* **Droid**
+    * Does not have Morale. Cannot suffer Morale damage and cannot Break. Immune to chemical attacks.
+* **Fast**
+    * Once per round, may take a free Move maneuver.
+* **APC**
+    * When taking a Move Maneuver, may move a single Infantry Unit in Close range to the same destination.
+* **Anti Armor**
+    * This Unit's attacks ignore a point of armor per rank of Anti Armor.
+* **Breakthrough**
+    * After a successful Attack action, may perform a move maneuver as an incidental. This move may be through an enemy unit.

@@ -9,3 +9,11 @@
 | Assault 1 |      |         |          |
 | Elite 1   |      |         |          |
 
+### Loyalist HMV 
+|           | Size | Quality | Armament |
+|-----------|------|---------|----------|
+|           |   1  |     3   |   4      |
+| **Strength**  | ♦♦♦ | **Losses**  | **Morale**  |
+| **Armor**     | 2   | 0         |  0      |
+| **Defense**   |  0  | 6          |  7     |
+| Assault 2 |       |        |          |

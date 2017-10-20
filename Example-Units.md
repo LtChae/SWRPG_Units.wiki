@@ -17,3 +17,13 @@
 | **Armor**     | 2   | 0         |  0      |
 | **Defense**   |  0  | 6          |  7     |
 | Assault 2 |       |        |          |
+
+### B1 platoon  
+|           | Size | Quality | Armament |
+|-----------|------|---------|----------|
+|           |   2  |     2   |   3     |
+| **Strength**  | ♦♦ | **Losses**  | **Morale**  |
+| **Armor**     | 1   | 0         |  0      |
+| **Defense**   |  0  | 8          |  0    |
+| droid |       |        |          |
+
